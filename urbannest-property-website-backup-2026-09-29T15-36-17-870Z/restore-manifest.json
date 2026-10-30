@@ -1,0 +1,102 @@
+[
+  {
+    "name": "prisma/migrations/20260929050000_property_location_website/migration.sql",
+    "existed": false
+  },
+  {
+    "name": "prisma/schema.prisma",
+    "existed": true
+  },
+  {
+    "name": "src/app/api/properties/[propertyId]/location/route.ts",
+    "existed": false
+  },
+  {
+    "name": "src/app/api/properties/[propertyId]/photo-details/route.ts",
+    "existed": false
+  },
+  {
+    "name": "src/app/dashboard/properties/[id]/edit/page.tsx",
+    "existed": true
+  },
+  {
+    "name": "src/app/p/[id]/page.tsx",
+    "existed": true
+  },
+  {
+    "name": "src/components/enquiries/property-enquiry-form.tsx",
+    "existed": true
+  },
+  {
+    "name": "src/components/maps/google-loader.ts",
+    "existed": false
+  },
+  {
+    "name": "src/components/maps/location-picker.tsx",
+    "existed": false
+  },
+  {
+    "name": "src/components/maps/property-map.tsx",
+    "existed": false
+  },
+  {
+    "name": "src/components/maps/static-location.tsx",
+    "existed": false
+  },
+  {
+    "name": "src/components/property-website/mortgage-calculator.tsx",
+    "existed": false
+  },
+  {
+    "name": "src/components/property-website/property-showcase.css",
+    "existed": false
+  },
+  {
+    "name": "src/components/property-website/property-showcase.tsx",
+    "existed": false
+  },
+  {
+    "name": "src/components/property-website/showcase-gallery.tsx",
+    "existed": false
+  },
+  {
+    "name": "src/components/property-website/viewing-dialog.tsx",
+    "existed": false
+  },
+  {
+    "name": "src/components/property-website/website-preview.tsx",
+    "existed": true
+  },
+  {
+    "name": "src/components/property/property-editor.tsx",
+    "existed": true
+  },
+  {
+    "name": "src/lib/properties/editor.ts",
+    "existed": true
+  },
+  {
+    "name": "src/lib/property-location.ts",
+    "existed": false
+  },
+  {
+    "name": "src/lib/property-templates.ts",
+    "existed": true
+  },
+  {
+    "name": "src/server/enquiries/notify.ts",
+    "existed": true
+  },
+  {
+    "name": "src/server/properties/location.ts",
+    "existed": false
+  },
+  {
+    "name": "src/server/properties/presentation.ts",
+    "existed": true
+  },
+  {
+    "name": "src/server/properties/save-property.ts",
+    "existed": true
+  }
+]
